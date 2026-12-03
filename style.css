@@ -142,9 +142,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, [tabindex]:focus-vis
 .card-art { position: relative; aspect-ratio: 1.65; overflow: hidden; margin: -20px -20px 15px; border-radius: 19px 19px 0 0; background: var(--soft); }
 .card-art img { width: 100%; height: 100%; object-fit: contain; object-position: center; transition: transform .35s; }
 .certificate-card:hover .card-art img { transform: scale(1.045); }
-.card-art-pdf { display: flex; align-items: center; gap: 13px; padding: 14px 18px; background: linear-gradient(110deg, color-mix(in srgb, var(--accent) 8%, var(--card)), var(--soft)); }
-.pdf-stamp { display: grid; width: 42px; height: 49px; place-items: center; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 8px; background: var(--card); color: var(--accent); font: 9px var(--mono); clip-path: polygon(0 0, 75% 0, 100% 24%, 100% 100%, 0 100%); }
-.paper-lines { width: min(36%, 112px); height: 35px; opacity: .55; background: repeating-linear-gradient(to bottom, transparent 0 7px, #758174 7px 8px); }
 .card-top { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; }
 .provider-tag { color: var(--accent); font: 9px var(--mono); letter-spacing: .07em; }
 .card-open { display: grid; width: 28px; height: 28px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--muted); font-size: 13px; cursor: pointer; }

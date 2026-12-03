@@ -79,9 +79,8 @@ function renderCertificates() {
     card.className = "certificate-card";
 
     const source = `assets/${encodeURIComponent(item.file).replaceAll("%2F", "/")}`;
-    const art = item.kind === "image"
-      ? `<div class="card-art"><img src="${source}" alt="" loading="lazy"></div>`
-      : `<div class="card-art card-art-pdf"><span class="pdf-stamp">PDF</span><span class="paper-lines" aria-hidden="true"></span></div>`;
+    const imageSource = item.kind === "image" ? source : source.replace(/\.pdf$/i, "-preview.jpg");
+    const art = `<div class="card-art"><img src="${imageSource}" alt="${item.title} certificate" loading="lazy"></div>`;
 
     card.innerHTML = `${art}
       <div class="card-top">
