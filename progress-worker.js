@@ -6,6 +6,12 @@ const allowedOrigins = new Set([
 const cacheDurationMs = 55_000;
 let cachedStats;
 let cachedAt = 0;
+const hackerRankHeaders = {
+  "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
+  "Accept-Language": "en-US,en;q=0.9",
+  "Referer": "https://www.hackerrank.com/",
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+};
 
 const query = `
   query userPublicProfile($username: String!, $year: Int) {
@@ -223,8 +229,10 @@ async function fetchLeetCode() {
 }
 
 async function fetchHackerRankCertificates() {
-  const response = await fetch("https://www.hackerrank.com/profile/26ec040");
-  if (!response.ok) throw new Error("HackerRank could not provide the public certificate list.");
+  const response = await fetch("https://www.hackerrank.com/profile/26ec040", {
+    headers: hackerRankHeaders
+  });
+  if (!response.ok) throw new Error(`HackerRank certificate list returned ${response.status}.`);
 
   const html = await response.text();
   const links = [...html.matchAll(/<a\b[^>]*href=["']([^"']*\/certificates\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi)];
@@ -258,8 +266,10 @@ async function fetchHackerRankCertificates() {
 }
 
 async function fetchHackerRankProgress() {
-  const response = await fetch("https://www.hackerrank.com/rest/hackers/26ec040/badges");
-  if (!response.ok) throw new Error("HackerRank could not provide public challenge progress.");
+  const response = await fetch("https://www.hackerrank.com/rest/hackers/26ec040/badges", {
+    headers: hackerRankHeaders
+  });
+  if (!response.ok) throw new Error(`HackerRank challenge progress returned ${response.status}.`);
 
   const result = await response.json();
   if (result.status !== true || !Array.isArray(result.models)) {
@@ -292,8 +302,10 @@ async function fetchHackerRankProgress() {
 }
 
 async function fetchHackerRankSkills() {
-  const response = await fetch("https://www.hackerrank.com/rest/hackers/26ec040/skills");
-  if (!response.ok) throw new Error("HackerRank could not provide public skills.");
+  const response = await fetch("https://www.hackerrank.com/rest/hackers/26ec040/skills", {
+    headers: hackerRankHeaders
+  });
+  if (!response.ok) throw new Error(`HackerRank profile skills returned ${response.status}.`);
 
   const skills = await response.json();
   if (!Array.isArray(skills) || !skills.every((skill) => typeof skill === "string")) {
@@ -304,11 +316,17 @@ async function fetchHackerRankSkills() {
 
 async function fetchHackerRankAccount() {
   const [profileResponse, scoresResponse] = await Promise.all([
-    fetch("https://www.hackerrank.com/rest/contests/master/hackers/26ec040/profile"),
-    fetch("https://www.hackerrank.com/rest/hackers/26ec040/scores")
+    fetch("https://www.hackerrank.com/rest/contests/master/hackers/26ec040/profile", {
+      headers: hackerRankHeaders
+    }),
+    fetch("https://www.hackerrank.com/rest/hackers/26ec040/scores", {
+      headers: hackerRankHeaders
+    })
   ]);
   if (!profileResponse.ok || !scoresResponse.ok) {
-    throw new Error("HackerRank could not provide public account and domain score data.");
+    throw new Error(
+      `HackerRank account data returned ${profileResponse.status}; domain scores returned ${scoresResponse.status}.`
+    );
   }
 
   const [profile, scores] = await Promise.all([profileResponse.json(), scoresResponse.json()]);
