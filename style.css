@@ -286,6 +286,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, [tabindex]:focus-vis
 .contact-detail-link { display: flex; align-items: center; gap: 14px; padding: 17px 0; border-top: 1px solid var(--line); }
 .contact-detail-link:last-child { border-bottom: 1px solid var(--line); }
 .contact-detail-icon { display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center; border-radius: 50%; background: var(--soft); color: var(--accent); font: 600 14px var(--mono); }
+.contact-brand-icon { background: transparent; }
+.contact-brand-icon svg { display: block; width: 28px; height: 28px; }
 .contact-detail-link > span:nth-child(2) { display: grid; gap: 3px; flex: 1; min-width: 0; }
 .contact-detail-link small { color: var(--muted); font: 9px var(--mono); letter-spacing: .1em; }
 .contact-detail-link b { overflow-wrap: anywhere; font-size: 12px; }
