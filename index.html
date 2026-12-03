@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5ef">
+  <meta name="theme-color" content="#f4f5f7">
   <meta name="description" content="Meet Delliganesh M, an ECE student learning to build clear and useful websites.">
   <title>Delliganesh M | Frontend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261204">
-  <script src="script.js?v=20261204" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261204-19">
+  <script src="progress-config.js?v=20261204-6"></script>
+  <script src="script.js?v=20261204-11" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +31,7 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About</a>
       <a href="certificates.html">Certificates</a>
+      <a href="progress.html">Progress</a>
       <button class="theme-toggle" type="button" aria-label="Switch color theme">
         <span class="theme-icon">☾</span>
         <span class="theme-label">Dark mode</span>
@@ -59,7 +61,7 @@
         </div>
         <div class="floating-note note-top">
           <span class="note-icon">✳</span>
-          <span><b>20 certificates</b><small>and counting</small></span>
+          <span><b><span id="certificate-count" data-non-hacker-rank-count="12">20</span> certificates</b><small id="certificate-count-status">and counting</small></span>
         </div>
         <div class="floating-note note-bottom">
           <span class="note-icon code-icon">&lt;/&gt;</span>
@@ -83,8 +85,14 @@
         <p>Browse, search and preview the certificates I’ve earned.</p>
         <span class="text-link">View certificates <span>↗</span></span>
       </a>
+      <a class="home-link-card" href="progress.html">
+        <span class="eyebrow">03 / PROGRESS</span>
+        <h2>Practice in motion</h2>
+        <p>See my LeetCode problem-solving progress and HackerRank certificates.</p>
+        <span class="text-link">View my progress <span>↗</span></span>
+      </a>
       <a class="home-link-card" href="contact.html">
-        <span class="eyebrow">03 / CONTACT</span>
+        <span class="eyebrow">04 / CONTACT</span>
         <h2>Let’s talk</h2>
         <p>Share an idea, say hello or connect with me.</p>
         <span class="text-link">Get in touch <span>↗</span></span>

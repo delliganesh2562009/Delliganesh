@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f7">
+  <meta name="description" content="Track Delliganesh M’s LeetCode progress and verified HackerRank certificates.">
+  <title>Progress | Delliganesh M</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261204-19">
+  <script src="progress-config.js?v=20261204-6"></script>
+  <script src="script.js?v=20261204-11" defer></script>
+  <script src="progress.js?v=20261204-11" defer></script>
+</head>
+<body class="progress-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Delliganesh home">
+      <span class="brand-mark">D</span>
+      <span>Delliganesh<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="progress.html" aria-current="page">Progress</a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <span class="theme-icon">☾</span>
+        <span class="theme-label">Dark mode</span>
+      </button>
+      <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero section-wrap">
+      <p class="eyebrow">MY LEARNING PROGRESS</p>
+      <h1>Small steps.<br><span class="accent-text">Real progress.</span></h1>
+      <p>Follow my coding practice on LeetCode and see the skill certificates I’ve earned on HackerRank.</p>
+    </section>
+
+    <section class="progress-detail section-wrap" aria-label="Coding profile progress">
+      <div class="progress-toolbar">
+        <p id="progress-status" class="progress-status" role="status">Showing the latest checked LeetCode snapshot from 4 December 2026. Refresh to check for newer totals.</p>
+        <button id="progress-refresh" class="button button-primary" type="button">
+          Refresh profile data <span class="refresh-icon" aria-hidden="true">↻</span>
+        </button>
+      </div>
+
+      <div class="profile-grid">
+        <article class="profile-card leetcode-card">
+          <a class="profile-card-hitbox" href="https://leetcode.com/u/Delliganesh_M/" target="_blank" rel="noopener noreferrer" aria-label="Open LeetCode profile"></a>
+          <div class="profile-card-top">
+            <span class="eyebrow">LEETCODE · PROBLEM SOLVING</span>
+            <a class="profile-link" href="https://leetcode.com/u/Delliganesh_M/" target="_blank" rel="noopener noreferrer">Open profile <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="solved-total"><strong id="leetcode-solved">23</strong><span>problems solved</span></div>
+          <div class="difficulty-list" aria-label="Problems solved by difficulty">
+            <div class="difficulty-row"><span>Easy</span><strong id="leetcode-easy">06</strong><span class="difficulty-track" aria-hidden="true"><i id="leetcode-easy-bar" class="easy-fill"></i></span></div>
+            <div class="difficulty-row"><span>Medium</span><strong id="leetcode-medium">14</strong><span class="difficulty-track" aria-hidden="true"><i id="leetcode-medium-bar" class="medium-fill"></i></span></div>
+            <div class="difficulty-row"><span>Hard</span><strong id="leetcode-hard">03</strong><span class="difficulty-track" aria-hidden="true"><i id="leetcode-hard-bar" class="hard-fill"></i></span></div>
+          </div>
+          <div class="leetcode-extra-stats" aria-label="More LeetCode profile statistics">
+            <span><strong id="leetcode-ranking">4,360,340</strong><small>profile rank</small></span>
+            <span><strong id="leetcode-submissions">31</strong><small>submissions</small></span>
+            <span><strong id="leetcode-active-days">2</strong><small>active days</small></span>
+            <span><strong id="leetcode-streak">2</strong><small>day max streak</small></span>
+            <span><strong id="leetcode-acceptance">74.2%</strong><small>accepted / submissions</small></span>
+            <span><strong id="leetcode-contest-rating">—</strong><small id="leetcode-contest-detail">no contest rating</small></span>
+          </div>
+          <p class="profile-note">Counts shown are solved problems by difficulty. Use refresh to request the latest public profile totals.</p>
+        </article>
+
+        <article class="profile-card hackerrank-card">
+          <a class="profile-card-hitbox" href="https://www.hackerrank.com/profile/26ec040" target="_blank" rel="noopener noreferrer" aria-label="Open HackerRank profile"></a>
+          <div class="profile-card-top">
+            <span class="eyebrow">HACKERRANK · SKILL CERTIFICATES</span>
+            <span class="profile-symbol" aria-hidden="true">✳</span>
+          </div>
+          <div class="solved-total"><strong id="hackerrank-certificate-count">08</strong><span>certificates earned</span></div>
+          <ul id="hackerrank-domain-progress" class="hackerrank-domain-progress" aria-label="HackerRank problems solved by domain" aria-live="polite">
+            <li>
+              <div class="hackerrank-domain-heading"><span>C</span><strong>7 / 25 solved</strong></div>
+              <div class="hackerrank-domain-track" aria-hidden="true"><i style="width: 28%"></i></div>
+              <p class="hackerrank-domain-meta">2 of 5 stars · 55 points</p>
+            </li>
+          </ul>
+          <p id="hackerrank-short-summary">CSS, JavaScript, and other public profile skills.</p>
+          <a class="profile-link" href="https://www.hackerrank.com/profile/26ec040" target="_blank" rel="noopener noreferrer">View HackerRank profile <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="certificates.html">Browse all certificates <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="leetcode-public-details section-wrap" aria-labelledby="leetcode-details-title">
+      <div class="section-heading">
+        <p class="eyebrow">LEETCODE · PUBLIC PROFILE</p>
+        <h2 id="leetcode-details-title">Practice details.</h2>
+      </div>
+      <p id="leetcode-active-years" class="leetcode-active-years">Active years: 2026</p>
+      <div class="leetcode-data-grid">
+        <article class="leetcode-data-card">
+          <h3>Languages</h3>
+          <ul id="leetcode-languages" class="leetcode-data-list">
+            <li><span>C</span><strong>23 solved</strong></li>
+          </ul>
+        </article>
+        <article class="leetcode-data-card">
+          <h3>Skills practiced</h3>
+          <ul id="leetcode-skills" class="leetcode-data-list leetcode-skills">
+            <li><span>Dynamic Programming</span><small>Advanced · 3 solved</small></li>
+            <li><span>Backtracking</span><small>Advanced · 2 solved</small></li>
+            <li><span>Divide and Conquer</span><small>Advanced · 2 solved</small></li>
+            <li><span>Trie</span><small>Advanced · 1 solved</small></li>
+            <li><span>Hash Table</span><small>Intermediate · 5 solved</small></li>
+            <li><span>Greedy</span><small>Intermediate · 1 solved</small></li>
+            <li><span>Binary Search</span><small>Intermediate · 1 solved</small></li>
+            <li><span>Recursion</span><small>Intermediate · 3 solved</small></li>
+            <li><span>Sliding Window</span><small>Intermediate · 1 solved</small></li>
+            <li><span>Math</span><small>Intermediate · 5 solved</small></li>
+            <li><span>String</span><small>Fundamental · 11 solved</small></li>
+            <li><span>Array</span><small>Fundamental · 7 solved</small></li>
+            <li><span>Sorting</span><small>Fundamental · 3 solved</small></li>
+            <li><span>Stack</span><small>Fundamental · 1 solved</small></li>
+            <li><span>Linked List</span><small>Fundamental · 4 solved</small></li>
+            <li><span>Two Pointers</span><small>Fundamental · 6 solved</small></li>
+          </ul>
+        </article>
+        <article class="leetcode-data-card">
+          <h3>Recent accepted</h3>
+          <ul id="leetcode-recent" class="leetcode-data-list recent-submissions">
+            <li><a href="https://leetcode.com/problems/merge-k-sorted-lists/" target="_blank" rel="noopener noreferrer">Merge k Sorted Lists <small>2 days ago</small></a></li>
+            <li><a href="https://leetcode.com/problems/generate-parentheses/" target="_blank" rel="noopener noreferrer">Generate Parentheses <small>3 days ago</small></a></li>
+            <li><a href="https://leetcode.com/problems/merge-two-sorted-lists/" target="_blank" rel="noopener noreferrer">Merge Two Sorted Lists <small>3 days ago</small></a></li>
+          </ul>
+        </article>
+        <article class="leetcode-data-card">
+          <h3>Submissions by difficulty</h3>
+          <ul id="leetcode-submission-totals" class="leetcode-data-list">
+            <li><span>All</span><strong>31 total · 23 accepted</strong></li>
+            <li><span>Easy</span><strong>11 total · 6 accepted</strong></li>
+            <li><span>Medium</span><strong>17 total · 14 accepted</strong></li>
+            <li><span>Hard</span><strong>3 total · 3 accepted</strong></li>
+          </ul>
+        </article>
+      </div>
+      <article class="leetcode-activity-card">
+        <div class="activity-card-heading">
+          <h3>Submission activity</h3>
+          <span id="leetcode-activity-summary">2 active days this year</span>
+        </div>
+        <div id="leetcode-activity-calendar" class="leetcode-activity-calendar" role="img" aria-label="LeetCode daily submission activity"></div>
+        <p id="leetcode-contest-summary" class="activity-card-note">No public LeetCode contest rating is listed.</p>
+      </article>
+    </section>
+
+    <section class="hackerrank-public-details section-wrap" aria-labelledby="hackerrank-details-title">
+      <div class="section-heading">
+        <p class="eyebrow">HACKERRANK · PUBLIC PROFILE</p>
+        <h2 id="hackerrank-details-title">Skills and domain scores.</h2>
+      </div>
+      <p id="hackerrank-account-summary" class="hackerrank-account-summary">DELLIGANESH M · India · HackerRank level 5</p>
+      <div class="hackerrank-public-grid">
+        <article class="leetcode-data-card">
+          <h3>Profile skills</h3>
+          <ul id="hackerrank-skills" class="leetcode-data-list">
+            <li>Css</li>
+            <li>Javascript(Intermediate)</li>
+          </ul>
+        </article>
+        <article class="leetcode-data-card">
+          <h3>Practice domain scores</h3>
+          <ul id="hackerrank-domain-scores" class="leetcode-data-list">
+            <li><span>C</span><strong>55 points</strong></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="progress-certificates section-wrap" aria-labelledby="earned-certificates-title">
+      <div class="section-heading">
+        <p class="eyebrow">HACKERRANK · VERIFIED</p>
+        <h2 id="earned-certificates-title">Skill certificates.</h2>
+      </div>
+      <ul class="verified-certificates">
+        <li><a href="https://www.hackerrank.com/certificates/7db0e50cc021" target="_blank" rel="noopener noreferrer">CSS (Basic) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/563964fb1efd" target="_blank" rel="noopener noreferrer">JavaScript (Intermediate) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/256dcd52b756" target="_blank" rel="noopener noreferrer">React (Basic) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/b47c54c5ceb0" target="_blank" rel="noopener noreferrer">REST API (Intermediate) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/c12ae18943a4" target="_blank" rel="noopener noreferrer">Problem Solving (Basic) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/4a87ecf8e6d3" target="_blank" rel="noopener noreferrer">SQL (Basic) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/5748fc9bcee4" target="_blank" rel="noopener noreferrer">SQL (Intermediate) <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.hackerrank.com/certificates/0112d49d60c7" target="_blank" rel="noopener noreferrer">SQL (Advanced) <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+
+    <section class="leetcode-achievements section-wrap" aria-labelledby="leetcode-achievements-title">
+      <div class="section-heading">
+        <p class="eyebrow">LEETCODE · ACHIEVEMENTS</p>
+        <h2 id="leetcode-achievements-title">Badges earned.</h2>
+      </div>
+      <ul id="leetcode-badges" class="leetcode-badges" aria-live="polite">
+        <li class="badge-empty">No public badges were listed in the latest profile snapshot.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">D</span><span>Delliganesh<span class="brand-dot">.</span></span></a>
+    <p>Built with care. Always learning.</p>
+    <a href="#main" class="back-top">BACK TO TOP ↑</a>
+    <span class="copyright">© <span id="year"></span> DELLIGANESH M</span>
+  </footer>
+</body>
+</html>
