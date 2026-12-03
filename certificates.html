@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Search and view Delliganesh M’s web, data and community certificates.">
+  <title>Certificates | Delliganesh M</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Delliganesh home">
+      <span class="brand-mark">D</span>
+      <span>Delliganesh<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="certificates.html" aria-current="page">Certificates</a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <span class="theme-icon">☾</span>
+        <span class="theme-label">Dark mode</span>
+      </button>
+      <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="certificates section-wrap" id="certificates">
+      <div class="cert-heading">
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING LOG</p>
+          <h1>Proof of<br><span class="muted-text">curiosity.</span></h1>
+        </div>
+        <p class="cert-intro">Each certificate shows something new I learned. Search or choose a topic to find one.</p>
+      </div>
+      <div class="cert-toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="certificate-search" type="search" placeholder="Search certificates…" aria-label="Search certificates">
+        </label>
+        <div id="filters" class="filter-list" aria-label="Filter certificates"></div>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="certificate-grid" class="certificate-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">D</span><span>Delliganesh<span class="brand-dot">.</span></span></a>
+    <p>Built with care. Always learning.</p>
+    <a href="#certificates" class="back-top">BACK TO TOP ↑</a>
+    <span class="copyright">© <span id="year"></span> DELLIGANESH M</span>
+  </footer>
+
+  <dialog id="certificate-dialog" class="certificate-dialog">
+    <button class="dialog-close" type="button" aria-label="Close preview">×</button>
+    <p id="dialog-category" class="eyebrow"></p>
+    <h2 id="dialog-title"></h2>
+    <div id="dialog-preview" class="dialog-preview"></div>
+    <a id="dialog-open" class="button button-primary" target="_blank" rel="noopener">Open certificate ↗</a>
+  </dialog>
+</body>
+</html>
