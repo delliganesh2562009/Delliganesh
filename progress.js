@@ -387,7 +387,7 @@ async function refreshProgress(manual) {
       updateCount("#hackerrank-certificate-count", data.certificates.length);
     }
 
-    if (Array.isArray(data.hackerrankProgress)) renderHackerRankProgress(data.hackerrankProgress);
+    if (Array.isArray(data.hackerRankProgress)) renderHackerRankProgress(data.hackerRankProgress);
     else errors.push("HackerRank challenge progress could not be refreshed.");
 
     if (Array.isArray(data.hackerRankSkills)) renderHackerRankSkills(data.hackerRankSkills);
