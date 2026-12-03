@@ -431,7 +431,7 @@ export default {
       return jsonResponse({ error: "Neither public profile could be refreshed.", details: errors }, 502, origin);
     }
 
-    cachedStats = {
+    const responseData = {
       checkedAt: new Date().toISOString(),
       solved: leetcode ? leetcode.solved : null,
       leetcode: leetcode ? {
@@ -450,7 +450,10 @@ export default {
       hackerRankAccount,
       errors
     };
-    cachedAt = Date.now();
-    return jsonResponse(cachedStats, 200, origin);
+    if (!Object.keys(errors).length) {
+      cachedStats = responseData;
+      cachedAt = Date.now();
+    }
+    return jsonResponse(responseData, 200, origin);
   }
 };
