@@ -413,7 +413,7 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
       entry.target.classList.add("is-visible");
       observer.unobserve(entry.target);
     });
-  }, { threshold: 0.12 });
+  }, { threshold: 0 });
 
   document.querySelectorAll("main > section:not(.hero)").forEach((section) => {
     section.classList.add("reveal");
