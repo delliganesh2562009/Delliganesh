@@ -156,10 +156,10 @@ function openCertificate(item) {
     message.textContent = "This certificate is hosted by HackerRank. Open the verification page to view it.";
     preview.append(message);
   } else {
-    const frame = document.createElement("iframe");
-    frame.src = source;
-    frame.title = `${item.title} certificate preview`;
-    preview.append(frame);
+    const image = document.createElement("img");
+    image.src = `assets/${encodeURIComponent(item.file).replaceAll("%2F", "/")}`.replace(/\.pdf$/i, "-preview.jpg");
+    image.alt = `${item.title} certificate preview`;
+    preview.append(image);
   }
 
   dialog.showModal();
